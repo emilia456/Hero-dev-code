@@ -259,20 +259,10 @@ footer .footer-container{
     margin-right: 24px;
 }
 .footer-container .form input [type="text"],
- {
-    width:461px;
-    padding:18px 31px;
-    margin-bottom:24px;
-    border: none;
-    border-radius: 5px;
-    color: #757575;
-}
 .footer-container .form textarea{
     width:461px;
     padding:18px 31px;
     margin-bottom:24px;
     border: none;
     border-radius: 5px;
-    color: #757575;
-}
-}
+    color: #757575;}
